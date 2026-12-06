@@ -1,0 +1,173 @@
+
+/* THEME VARIABLES */
+
+:root {
+  color-scheme: light;
+  font-family: Inter, "Aptos", "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --page-bg: #ffffff;
+  --section-bg: #f7f7ff;
+  --card-bg: rgba(255, 255, 255, 0.85);
+  --heading-color: #202033;
+  --text-color: #777788;
+  --accent-color: #8881c9;
+  --border-color: rgba(136, 129, 201, 0.18);
+  --input-bg: #fbfaff;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page-bg: #11111d;
+  --section-bg: #171727;
+  --card-bg: rgba(32, 31, 52, 0.9);
+  --heading-color: #f1f0ff;
+  --text-color: #b8b6cb;
+  --accent-color: #aaa2ee;
+  --border-color: rgba(170, 162, 238, 0.2);
+  --input-bg: #222137;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--page-bg);
+  transition: background 0.3s ease;
+}
+
+.star-background {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+body {
+  background: var(--page-bg);
+  color: var(--text-color);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* DARK MODE — SECTIONS */
+
+:root[data-theme="dark"] .about-section,
+:root[data-theme="dark"] .projects-section,
+:root[data-theme="dark"] .contact-section {
+  background: var(--page-bg);
+}
+
+:root[data-theme="dark"] .skills-section,
+:root[data-theme="dark"] .experience-section {
+  background: var(--section-bg);
+}
+
+/* HEADINGS AND TEXT */
+
+:root[data-theme="dark"] .about-heading h2,
+:root[data-theme="dark"] .skills-header h2,
+:root[data-theme="dark"] .projects-header h2,
+:root[data-theme="dark"] .experience-header h2,
+:root[data-theme="dark"] .contact-left h2,
+:root[data-theme="dark"] .about-detail h3,
+:root[data-theme="dark"] .skill-card h3,
+:root[data-theme="dark"] .project-card h3,
+:root[data-theme="dark"] .timeline-card h3,
+:root[data-theme="dark"] .contact-form h3 {
+  color: var(--heading-color);
+}
+
+:root[data-theme="dark"] .about-description,
+:root[data-theme="dark"] .skills-header p,
+:root[data-theme="dark"] .projects-header > p,
+:root[data-theme="dark"] .project-description,
+:root[data-theme="dark"] .experience-header p,
+:root[data-theme="dark"] .timeline-card p,
+:root[data-theme="dark"] .contact-left > p {
+  color: var(--text-color);
+}
+
+/* CARDS */
+
+:root[data-theme="dark"] .skill-card,
+:root[data-theme="dark"] .project-card,
+:root[data-theme="dark"] .timeline-card,
+:root[data-theme="dark"] .contact-form {
+  background: var(--card-bg);
+  border-color: var(--border-color);
+}
+
+:root[data-theme="dark"] .project-card.featured {
+  background: linear-gradient(125deg, #24223d, #171727);
+}
+
+:root[data-theme="dark"] .skill-tags span,
+:root[data-theme="dark"] .project-technologies span,
+:root[data-theme="dark"] .timeline-tags span {
+  background: #292743;
+  color: #c5c0f4;
+  border-color: var(--border-color);
+}
+
+/* CONTACT FORM */
+
+:root[data-theme="dark"] .contact-form input,
+:root[data-theme="dark"] .contact-form textarea {
+  background: var(--input-bg);
+  color: var(--heading-color);
+  border-color: var(--border-color);
+}
+
+:root[data-theme="dark"] .contact-form label {
+  color: var(--text-color);
+}
+
+:root[data-theme="dark"] .timeline-card h4,
+:root[data-theme="dark"] .about-detail p,
+:root[data-theme="dark"] .contact-form > p {
+  color: var(--text-color);
+}
+
+/* DARK MODE: EXPERIENCE, EDUCATION, AND HIGHLIGHTS */
+
+:root[data-theme="dark"] .timeline-marker {
+  border-color: rgba(170, 162, 238, 0.3);
+  background: #222137;
+  color: #c5c0f4;
+}
+
+:root[data-theme="dark"] .timeline-date,
+:root[data-theme="dark"] .timeline-type {
+  color: #aaa2ee;
+}
+
+:root[data-theme="dark"] .highlights-container {
+  border-color: var(--border-color);
+  background: rgba(25, 24, 43, 0.92);
+  box-shadow: 0 18px 55px rgba(0, 0, 0, 0.2);
+}
+
+:root[data-theme="dark"] .highlight-card {
+  border-color: var(--border-color);
+  background: rgba(34, 33, 55, 0.9);
+  color: #b9b1f1;
+}
+
+:root[data-theme="dark"] .highlight-card strong,
+:root[data-theme="dark"] .highlight-card h3 {
+  color: var(--heading-color);
+}
+
+:root[data-theme="dark"] .highlight-card p {
+  color: var(--text-color);
+}
+
+:root[data-theme="dark"] .availability {
+  border-color: rgba(105, 189, 130, 0.28);
+  background: rgba(105, 189, 130, 0.12);
+  color: #9bd7ad;
+}
+
+:root[data-theme="dark"] .highlight-contact {
+  color: #b9b1f1;
+}
