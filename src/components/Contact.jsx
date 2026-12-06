@@ -23,12 +23,10 @@ function Contact() {
     const message = form.message.value;
 
     const subject = encodeURIComponent(`Portfolio contact from ${name}`);
-    const body = encodeURIComponent(
-      `Name: ${name}\nEmail: ${email}\n\n${message}`
-    );
+    const body = encodeURIComponent(message);
 
     window.location.href =
-      `mailto:YOUR_EMAIL@example.com?subject=${subject}&body=${body}`;
+      `mailto:lachhebsihem@outlook.com?subject=${subject}&body=${body}`;
   };
 
   return (
