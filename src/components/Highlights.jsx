@@ -6,7 +6,7 @@ import "./Highlights.css";
 const highlights = [
   { value: "Bac+3", title: "statEducation", detail: "statEducationDetail", icon: GraduationCap },
   { value: "03", title: "statInternships", detail: "statInternshipsDetail", icon: BriefcaseBusiness },
-  { value: "03", title: "statProjects", detail: "statProjectsDetail", icon: FolderKanban },
+  { value: "04", title: "statProjects", detail: "statProjectsDetail", icon: FolderKanban },
   { value: "03", title: "statLanguages", detail: "statLanguagesDetail", icon: Languages },
 ];
 
