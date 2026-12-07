@@ -51,13 +51,13 @@ function Footer() {
 
         <div className="footer-social">
           <span>{t("letsConnect")}</span>
-          <a href="YOUR_LINKEDIN_URL" target="_blank" rel="noreferrer">
+          <a href="https://www.linkedin.com/in/sihem-lachheb/" target="_blank" rel="noreferrer">
             <BriefcaseBusiness size={18} /> LinkedIn
           </a>
-          <a href="YOUR_GITHUB_URL" target="_blank" rel="noreferrer">
+          <a href="https://github.com/Sihem8" target="_blank" rel="noreferrer">
             <Code2 size={18} /> GitHub
           </a>
-          <a href="mailto:YOUR_EMAIL@example.com">
+          <a href="mailto:lachhebsihem@outlook.com">
             <Mail size={18} /> {t("email")}
           </a>
         </div>
