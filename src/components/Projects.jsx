@@ -1,10 +1,11 @@
-import { ArrowUpRight, ArrowLeft, ArrowRight, Network, Server, Globe } from "lucide-react";
+import { ArrowUpRight, ArrowLeft, ArrowRight, Network, Server, Globe, Utensils } from "lucide-react";
 import { AnimatePresence, motion, useInView, useReducedMotion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 import { useLanguage } from "../context/LanguageContext";
 import smartNocScreenshot from "../assets/smartnoc.png";
 import enterpriseScreenshot from "../assets/entreprise.png";
 import aurelleScreenshot from "../assets/aurelle.png";
+import foodlyScreenshot from "../assets/foodly.png";
 import "./Projects.css";
 
 const projects = [
@@ -41,6 +42,18 @@ const projects = [
     preview: "aurelle",
     screenshot: aurelleScreenshot,
     link: "https://aurelle-steel.vercel.app/",
+    linkLabel: "viewProject",
+  },
+  {
+    number: "04",
+    category: "foodDevelopment",
+    title: "foodDeliveryTitle",
+    description: "foodDeliveryDescription",
+    technologies: ["React", "JavaScript", "Vercel"],
+    icon: Utensils,
+    preview: "foodly",
+    screenshot: foodlyScreenshot,
+    link: "https://foodly-food.vercel.app/",
     linkLabel: "viewProject",
   },
 ];
